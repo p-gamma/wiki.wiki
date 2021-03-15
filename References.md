@@ -1,4 +1,4 @@
-1. IPLD - InterPlanetary Linked Data [docs](https://docs.ipld.io/) | [github](https://github.com/ipld) ㏄
+1. IPLD - InterPlanetary Linked Data [docs](https://docs.ipld.io/) | [github](https://github.com/ipld) CC
 1. [Blueprint of a distributed social network on IPFS - and its problems](https://beyermatthias.de/blog/2017/10/31/blueprint-of-a-distributed-social-network-on-ipfs---and-its-problems/)
 1. [Blueprint of a distributed social network on IPFS - and its problems (2)](https://beyermatthias.de/blog/2018/02/25/blueprint-of-a-distributed-social-network-on-ipfs---and-its-problems-2/)
 1. [Blueprint of a distributed social network on IPFS - and its problems (Blog Article)](https://discuss.ipfs.io/t/blueprint-of-a-distributed-social-network-on-ipfs-2-blog-article/2171/2)
