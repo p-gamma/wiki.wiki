@@ -18,3 +18,4 @@
 1. [The Case for a Decentralized Social Network](https://medium.com/coinmonks/the-case-for-a-decentralized-social-network-2683b727abf5)
 1. [Inrupt](https://inrupt.com/)
 1. [Follow - decentralized, censorship resistant publication and subscription (social media) on IPFS](https://github.com/iohzrd/follow)
+1. [Orbit - A distributed, serverless, peer-to-peer chat application on IPFS](https://github.com/orbitdb/orbit)
