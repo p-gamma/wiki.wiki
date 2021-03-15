@@ -1,3 +1,3 @@
 Welcome to the Project Gamma Wiki!
 
-Online references
+Online [references](references)
