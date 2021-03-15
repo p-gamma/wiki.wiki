@@ -12,6 +12,8 @@
 1. [Arbore](https://github.com/MichaelMure/Arbore)
 1. [Quest Network qDesk](https://github.com/QuestNetwork/qD)
 1. [Bitnation Pangea](https://tse.bitnation.co/)
+1. [[COMMUNITY DISCUSSION] IpfsCloud v2.0 Draft](https://discuss.ipfs.io/t/community-discussion-ipfscloud-v2-0-draft/5420)
+1. [WebRTC IPFS Signaling](https://github.com/cretz/webrtc-ipfs-signaling)
 1. [The Case for a Decentralized Social Network](https://medium.com/coinmonks/the-case-for-a-decentralized-social-network-2683b727abf5)
 1. [Inrupt](https://inrupt.com/)
 1. [Follow - decentralized, censorship resistant publication and subscription (social media) on IPFS](https://github.com/iohzrd/follow)
