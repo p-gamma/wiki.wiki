@@ -14,7 +14,7 @@
 1. [InterPlanetary Linked Data](https://docs.ipld.io/)
 1. [IPID Interplanetary Identifiers](https://github.com/jonnycrunch/ipid)
 1. [IPLD as a general pattern for DID documents and Verifiable Claims](https://github.com/WebOfTrustInfo/rwot7-toronto/blob/master/draft-documents/ipld_did_documents.md)
-1. Arbore [web](https://arbo.re/) | [github](https://github.com/MichaelMure/Arbore) | GNU GPL v.3
+1. Arbore - P2P file sharing [web](https://arbo.re/) | [github](https://github.com/MichaelMure/Arbore) | GNU GPL v.3
 1. [Quest Network qDesk](https://github.com/QuestNetwork/qD)
 1. [Bitnation Pangea](https://tse.bitnation.co/)
 1. [Orbit - A distributed, serverless, peer-to-peer chat application on IPFS](https://github.com/orbitdb/orbit)
