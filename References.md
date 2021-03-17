@@ -11,7 +11,6 @@
 1. [IPFS PubSub demo](https://github.com/ipfs-shipyard/ipfs-pubsub-room-demo)
 1. [Mastodon project](https://joinmastodon.org/)
 1. [Cage the Mastodon -An overview of features for dealing with abuse and harassment](https://blog.joinmastodon.org/2018/07/cage-the-mastodon/)
-1. [InterPlanetary Linked Data](https://docs.ipld.io/)
 1. [IPID Interplanetary Identifiers](https://github.com/jonnycrunch/ipid)
 1. [IPLD as a general pattern for DID documents and Verifiable Claims](https://github.com/WebOfTrustInfo/rwot7-toronto/blob/master/draft-documents/ipld_did_documents.md)
 1. Arbore - P2P file sharing [web](https://arbo.re/) | [github](https://github.com/MichaelMure/Arbore) | GNU GPL v.3
