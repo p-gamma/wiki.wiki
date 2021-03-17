@@ -3,7 +3,8 @@
 1. IPLD - InterPlanetary Linked Data [docs](https://docs.ipld.io/) | [github](https://github.com/ipld) | CC
 1. IPFS packages for mobile (gomobile-ipfs) [github](https://github.com/berty/gomobile-ipfs) | Dual MIT/Apache-2.0
 1. IPFS Search [site](https://ipfs-search.com/#/search) | [github](https://github.com/ipfs-search/ipfs-search) | GNU Affero General Public License v3.0
-1. [Orbit - A distributed, serverless, peer-to-peer chat application on IPFS](https://github.com/orbitdb/orbit)
+1. OrbitDB - a serverless, distributed, peer-to-peer database [web](https://orbitdb.org/) | [github](https://github.com/orbitdb/orbit-db) | MIT
+1. Orbit - a distributed, serverless, p2p chat application on IPFS [web](https://orbit.chat) | [git](https://github.com/orbitdb/orbit-web) | MIT
 1. [Blueprint of a distributed social network on IPFS - and its problems](https://beyermatthias.de/blog/2017/10/31/blueprint-of-a-distributed-social-network-on-ipfs---and-its-problems/)
 1. [Blueprint of a distributed social network on IPFS - and its problems (2)](https://beyermatthias.de/blog/2018/02/25/blueprint-of-a-distributed-social-network-on-ipfs---and-its-problems-2/)
 1. [Blueprint of a distributed social network on IPFS - and its problems (Blog Article)](https://discuss.ipfs.io/t/blueprint-of-a-distributed-social-network-on-ipfs-2-blog-article/2171/2)
