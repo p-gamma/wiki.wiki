@@ -31,7 +31,9 @@ community-discussion-ipfscloud-v2-0-draft/5420)
 
 # Implementations
 ## Social Media
-1. Mastodon project - Federated [web](https://joinmastodon.org/)
+1. Planetary.social (Scuttlebut) - [web](https://www.planetary.social/) | [github](https://github.com/planetary-social) | MPL-2.0
+1. Manyverse (Scuttlebut) - [web](https://www.manyver.se/) | [gitlab](https://gitlab.com/staltz/manyverse) | MPL-2.0
+1. Mastodon project (Federated) - [web](https://joinmastodon.org/)
 1. Steemit - distributed [web](https://steemit.com/)
 1. SocialX - distributed (waitlist) [web](https://socialx.network) | [whitepaper](https://socialx.network/wp-content/uploads/2018/12/Whitepaper-SocialX-v1.2.pdf)
 1. Voice - EOS coin (waitlist) [web](https://www.voice.com/)
