@@ -31,19 +31,21 @@ community-discussion-ipfscloud-v2-0-draft/5420)
 
 # Implementations
 ## Social Media
-1. Planetary.social (Scuttlebut) - [web](https://www.planetary.social/) | [github](https://github.com/planetary-social) | MPL-2.0
-1. Manyverse (Scuttlebut) - [web](https://www.manyver.se/) | [gitlab](https://gitlab.com/staltz/manyverse) | MPL-2.0
-1. Mastodon project (Federated) - [web](https://joinmastodon.org/)
-1. Steemit - distributed [web](https://steemit.com/)
-1. SocialX - distributed (waitlist) [web](https://socialx.network) | [whitepaper](https://socialx.network/wp-content/uploads/2018/12/Whitepaper-SocialX-v1.2.pdf)
-1. Voice - EOS coin (waitlist) [web](https://www.voice.com/)
-1. Sapien - SPN coin (beta) [web](https://www.sapien.network/)
-1. Minds - P2P ETH based [web](https://www.minds.com/) | [whitepaper](https://cdn-assets.minds.com/front/dist/en/assets/documents/Whitepaper-v0.5.pdf)
-1. SoMee - ONG Coin [web](https://somee.social/) | 
-1. APPICS - APX Token - Beta - [web](https://appics.com/)
-1. Peepeth - ETH Smart Contracts like twitter [web](https://peepeth.com/welcome)
-1. Dtube - video [web](https://d.tube/) | [github](https://github.com/dtube) | GNU GPL v.3
-1. Smoke - decentralized cannabis community -> No Url
-1. Sola - SOL coin -> Not exists
-1. Alfa - Privacy (has some adds engine) [web](https://www.alfa.io/) -> Not working
-1. Steepshot - On Steem blockchain [web](https://steepshot.io/) -> looks dead
+| # | Name | Technology | State | Links | Lincense | Date | Notes |
+| :---: | :--- | :--- |  :--- |  :---: |  :---: | :---: | :--- |
+| 1. |  Planetary.social | Scuttlebut |Active| [web](https://www.planetary.social/) \| [github](https://github.com/planetary-social) | MPL-2.0 | 
+| 2. |  Manyverse | Scuttlebut | Active | [web](https://www.manyver.se/) \| [gitlab](https://gitlab.com/staltz/manyverse) | MPL-2.0 |
+| 3. |  Mastodon project | Federated | | [web](https://joinmastodon.org/) | |
+| 4. |  Steemit | Steem, Dec | Active | [web](https://steemit.com/) \| [whitepaper](https://steem.com/steem-whitepaper.pdf) | MIT
+| 5. |  SocialX  | Dec, BC, IPFS, | stale | [web](https://socialx.network) \| [whitepaper](https://socialx.network/wp-content/uploads/2018/12/Whitepaper-SocialX-v1.2.pdf) | | 2018
+| 6. |  Voice | EOS coin |waitlist| [web](https://www.voice.com/) |
+| 7. |  Sapien | SPN (ERC-20) |beta| [web](https://www.sapien.network/) \| [whitepaper](https://common.sapien.network/static/pdf/SPNv1_4.pdf) |
+| 8. |  Minds | ERC-20| | [web](https://www.minds.com/) \| [whitepaper](https://cdn-assets.minds.com/front/dist/en/assets/documents/Whitepaper-v0.5.pdf) \| [gitlab](https://gitlab.com/minds) || 2015||
+| 9. |  SoMee | ONG (ERC-20) ||[web](https://somee.social/) | 
+| 10. |  APPICS | APX (EOS & Steem) | Beta | [web](https://appics.com/) \| [whitepaper](https://appics.com/downloads/Appics_Whitepaper.pdf) ||2016| Text in blockchain, images on AWS|
+| 11. |  Peepeth | ETH Smart Contracts | Can't access| [web](https://peepeth.com/welcome) ||| Like twitter |
+| 12. |  Dtube - video | DTC, IPFS    | Active | [web](https://d.tube/) \| [github](https://github.com/dtube) \| [whitepaper](https://token.d.tube/whitepaper.pdf) | GPL v.3 | 2017 |
+| 13. |  Smoke - decentralized cannabis community || No Url |
+| 14. |  Sola - SOL coin || Not exists |
+| 15. |  Alfa - Privacy (has some adds engine) || not working| [web](https://www.alfa.io/)
+| 16. |  Steepshot | steem blockchain | looks dead | [web](https://steepshot.io/)|
